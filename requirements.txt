@@ -1,0 +1,12 @@
+# ==================================================================
+# FedCDU Environment Dependencies (ICDM 2026 Reproducibility Q4.1)
+# Python 3.9+ is strictly recommended.
+# ==================================================================
+torch==2.0.1
+torchvision==0.15.2
+numpy==1.24.3
+scipy==1.10.1
+scikit-learn==1.2.2
+tqdm==4.65.0
+# Optional: For accelerated sparse matrix operations if extending to GNNs
+torch_geometric==2.3.1
